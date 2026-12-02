@@ -108,5 +108,7 @@ test('Verificar o cadastro de um filme via API', async({page})=>{
 
     await catalogoPage.favoritarFilme(card);
 
+    
+
 })
 
